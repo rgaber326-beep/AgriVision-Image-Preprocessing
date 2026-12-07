@@ -1,0 +1,7 @@
+Classes: 15
+Total images: 20624
+Missing images: 0
+Invalid images: 0
+Duplicate paths: 0
+Image sizes: Counter({(256, 256): 20624})
+Image modes: Counter({'RGB': 20623, 'RGBA': 1})

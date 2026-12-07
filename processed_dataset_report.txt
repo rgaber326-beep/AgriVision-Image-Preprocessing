@@ -1,0 +1,8 @@
+PROCESSED DATASET REPORT
+Expected images: 20624
+Found images: 20624
+Missing images: 0
+Invalid images: 0
+Image sizes: Counter({(256, 256): 20624})
+Color modes: Counter({'RGB': 20624})
+Total errors: 0
